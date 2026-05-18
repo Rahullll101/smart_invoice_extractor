@@ -1,0 +1,9 @@
+pytesseract
+opencv-python
+pillow
+easyocr
+openpyxl
+pandas
+streamlit
+flask
+logging
