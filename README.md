@@ -1,6 +1,6 @@
 # 📊 Smart Invoice Reimbursement & Benchmarking System
 
-An enterprise-grade, human-in-the-loop platform designed to ingest, validate, benchmark, and register invoice expenses. The platform leverages two competing multimodal AI APIs—**Groq (Llama-4 Multimodal)** and **Gemini (Gemini-3 Flash)**—comparing their output accuracy, speed, and cost metrics in real time. It features a robust interactive conflict resolver to allow users to override discrepancies before saving to the master Excel ledger.
+An enterprise-grade, human-in-the-loop platform designed to ingest, validate, benchmark, and register invoice expenses. The platform leverages two competing multimodal AI APIs—**Groq (Llama-4 Multimodal)** and **Gemini (Gemini-3.0 Flash preview)**—comparing their output accuracy, speed, and cost metrics in real time. It features a robust interactive conflict resolver to allow users to override discrepancies before saving to the master Excel ledger.
 
 ---
 
